@@ -3,9 +3,9 @@ en:
     plain: Save
     greeting: "Hello %{name}"
     deleted_entry: "Deleted entry%{class_name} (%{class_id})"
-    removed_later: This key will be removed in T4
-    changed_later: "Old text, will be reworded in T4"
-    placeholder_later: "Invited to %{event}"
+    changed_later: "Neuer Text, in T4 umformuliert"
+    placeholder_later: "Eingeladen zu %{event_name}"
+    added: Neuer Key aus T4
     multiline: |-
       Zeile eins
       Zeile zwei
