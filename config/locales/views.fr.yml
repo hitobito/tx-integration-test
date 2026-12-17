@@ -5,7 +5,7 @@ fr:
     deleted_entry: "Gelöschter Eintrag %{class_name}(#%{class_id})"
     removed_later: Dieser Key wird in T4 entfernt
     changed_later: "Alter Text, wird in T4 umformuliert"
-    placeholder_later: "Eingeladen zu %{event}"
+    placeholder_later: "Invité à %{event}"
     multiline: |-
       Zeile eins
       Zeile zwei
