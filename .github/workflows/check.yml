@@ -1,0 +1,12 @@
+# Dummy-Check für T10: wird in der Branch-Protection als "required" gesetzt.
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
