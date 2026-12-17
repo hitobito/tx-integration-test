@@ -1,6 +1,6 @@
 de:
   test:
-    plain: Speichern
+    plain: Sichern (nur auf stable)
     greeting: Hallo %{name}
     deleted_entry: Gelöschter Eintrag %{class_name}(#%{class_id})
     removed_later: Dieser Key wird in T4 entfernt
