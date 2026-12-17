@@ -1,0 +1,37 @@
+# Merged PRs der Transifex-Integration automatisch (Squash), sobald die
+# Required Checks grün sind. Test für hitobito#4668 / ADR-013.
+name: automerge-translations
+
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, ready_for_review]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  automerge:
+    if: >-
+      github.event.pull_request.user.login == 'transifex-integration[bot]' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR_URL: ${{ github.event.pull_request.html_url }}
+    steps:
+      - name: Only translated locale files changed
+        run: |
+          files=$(gh pr diff "$PR_URL" --name-only)
+          echo "$files"
+          if echo "$files" | grep -vqE '^config/locales/[^/]+\.yml$'; then
+            echo "::error::PR changes files outside config/locales"
+            exit 1
+          fi
+          if echo "$files" | grep -qE '\.de\.yml$'; then
+            echo "::error::PR changes the German source files"
+            exit 1
+          fi
+
+      - name: Enable auto-merge
+        run: gh pr merge "$PR_URL" --auto --squash
