@@ -1,7 +1,7 @@
 de_CH:
   test:
-    plain: Speichere
-    greeting: "Hoi %{name}"
+    plain: In Stei meissle
+    greeting: "Gugus %{name}"
     deleted_entry: "Gelöschter Eintrag %{class_name}(#%{class_id})"
     changed_later: "Neuer Text, in T4 umformuliert"
     placeholder_later: "Eingeladen zu %{event_name}"
