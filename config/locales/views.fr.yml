@@ -1,8 +1,8 @@
 fr:
   test:
     plain: Enregistrer
-    greeting: "Salut %{name}"
-    deleted_entry: "Gelöschter Eintrag %{class_name}(#%{class_id})"
+    greeting: "Bonjour %{name}"
+    deleted_entry: "Entrée supprimée %{class_name}(#%{class_id})"
     changed_later: "Neuer Text, in T4 umformuliert"
     placeholder_later: "Eingeladen zu %{event_name}"
     added: Neuer Key aus T4
