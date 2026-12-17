@@ -1,6 +1,6 @@
 en:
   test:
-    plain: Speichern
+    plain: Save
     greeting: "Hello %{name}"
     deleted_entry: "Deleted entry%{class_name} (%{class_id})"
     changed_later: "Neuer Text, in T4 umformuliert"
