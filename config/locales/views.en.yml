@@ -1,0 +1,14 @@
+en:
+  test:
+    plain: Speichern
+    greeting: "Hallo %{name}"
+    deleted_entry: "Deleted entry%{class_name} (%{class_id})"
+    removed_later: Dieser Key wird in T4 entfernt
+    changed_later: "Alter Text, wird in T4 umformuliert"
+    placeholder_later: "Eingeladen zu %{event}"
+    multiline: |-
+      Zeile eins
+      Zeile zwei
+    people:
+      one: "Eine Person wurde eingeladen"
+      other: "%{count} Personen wurden eingeladen"
