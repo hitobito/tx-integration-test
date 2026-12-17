@@ -3,7 +3,7 @@ fr:
     plain: Enregistrer
     greeting: "Salut %{name}"
     deleted_entry: "Gelöschter Eintrag %{class_name}(#%{class_id})"
-    changed_later: "Neuer Text, in T4 umformuliert"
+    changed_later: "Conflit local T9"
     placeholder_later: "Eingeladen zu %{event_name}"
     added: Nouvelle clé de T4
     restore_marker: Wiederherstellung nach T6
