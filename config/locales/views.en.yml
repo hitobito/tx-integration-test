@@ -1,11 +1,11 @@
 en:
   test:
-    plain: Save
+    plain: Sichern (nur auf stable)
     greeting: "Hello %{name}"
     deleted_entry: "Deleted entry%{class_name} (%{class_id})"
-    changed_later: "Neuer Text, in T4 umformuliert"
-    placeholder_later: "Eingeladen zu %{event_name}"
-    added: Neuer Key aus T4
+    removed_later: Dieser Key wird in T4 entfernt
+    changed_later: "Alter Text, wird in T4 umformuliert"
+    placeholder_later: "Eingeladen zu %{event}"
     multiline: |-
       Zeile eins
       Zeile zwei
