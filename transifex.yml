@@ -1,7 +1,11 @@
-git:
-  filters:
-    - filter_type: file
-      file_format: YML
-      source_language: de
-      source_file: config/locales/views.de.yml
-      translation_files_expression: config/locales/views.<lang>.yml
+# Format laut help.transifex.com (GitHub installation and configuration).
+# Falls die Integration die Datei ablehnt: Variante mit "git:" als Wurzel testen.
+filters:
+  - filter_type: file
+    file_format: YML
+    source_language: de
+    source_file: config/locales/views.de.yml
+    translation_files_expression: 'config/locales/views.<lang>.yml'
+    # Download-Modus wie im Release-Script (ADR-010). Ob die Integration ihn
+    # beachtet, ist Teil von T2.
+    mode: sourceastranslation
