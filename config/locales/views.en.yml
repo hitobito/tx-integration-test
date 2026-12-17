@@ -3,7 +3,7 @@ en:
     plain: Speichern
     greeting: "Hallo %{name}"
     deleted_entry: "Deleted entry%{class_name} (%{class_id})"
-    removed_later: Dieser Key wird in T4 entfernt
+    removed_later: This key will be removed in T4
     changed_later: "Alter Text, wird in T4 umformuliert"
     placeholder_later: "Eingeladen zu %{event}"
     multiline: |-
