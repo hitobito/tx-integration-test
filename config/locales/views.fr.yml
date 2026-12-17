@@ -6,7 +6,7 @@ fr:
     changed_later: "Nouveau texte, reformulé en T4"
     placeholder_later: "Eingeladen zu %{event_name}"
     added: Nouvelle clé de T4
-    restore_marker: Wiederherstellung nach T6
+    restore_marker: Restauration après T6
     multiline: |-
       Zeile eins
       Zeile zwei
