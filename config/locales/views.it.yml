@@ -1,11 +1,11 @@
 it:
   test:
     plain: Salva
-    greeting: "Salut %{name}"
+    greeting: "Hallo %{name}"
     deleted_entry: "Gelöschter Eintrag %{class_name}(#%{class_id})"
     changed_later: "Neuer Text, in T4 umformuliert"
     placeholder_later: "Eingeladen zu %{event_name}"
-    added: Nouvelle clé de T4
+    added: Neuer Key aus T4
     restore_marker: Wiederherstellung nach T6
     multiline: |-
       Zeile eins
