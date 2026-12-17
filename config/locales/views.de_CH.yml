@@ -1,6 +1,6 @@
 de_CH:
   test:
-    plain: Speichern
+    plain: Speichere
     greeting: "Hoi %{name}"
     deleted_entry: "Gelöschter Eintrag %{class_name}(#%{class_id})"
     changed_later: "Neuer Text, in T4 umformuliert"
