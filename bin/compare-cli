@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Vergleicht die von der Integration committeten Dateien mit dem, was das
+# Release-Script heute holen würde (tx pull -f --mode sourceastranslation).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+git fetch -q origin && git checkout -q master && git reset -q --hard origin/master
+tmp=$(mktemp -d)
+cp -r config .tx "$tmp"/
+(cd "$tmp" && tx pull -f --mode sourceastranslation >/dev/null)
+diff -ru config/locales "$tmp/config/locales" && echo "identisch mit sourceastranslation"

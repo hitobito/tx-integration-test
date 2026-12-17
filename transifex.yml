@@ -1,0 +1,7 @@
+git:
+  filters:
+    - filter_type: file
+      file_format: YML
+      source_language: de
+      source_file: config/locales/views.de.yml
+      translation_files_expression: config/locales/views.<lang>.yml
