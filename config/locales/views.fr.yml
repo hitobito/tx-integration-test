@@ -7,7 +7,7 @@ fr:
     placeholder_later: "Eingeladen zu %{event_name}"
     added: Nouvelle clé de T4
     restore_marker: Restauration après T6
-    t13_new_key: Neuer Key mit fr-Übersetzung im selben Commit
+    t13_new_key: Nouvelle clé avec traduction fr dans le même commit
     multiline: |-
       Zeile eins
       Zeile zwei
