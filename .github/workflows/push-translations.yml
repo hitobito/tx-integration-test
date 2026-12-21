@@ -1,0 +1,24 @@
+name: 'Transifex - Push translations of new keys'
+
+# T15: wie in einem Wagon, mit dem Core-Branch von hitobito/hitobito#4777
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - 'config/locales/*.yml'
+  workflow_dispatch:
+    inputs:
+      since:
+        description: Upload the translations of keys whose german text changed since this commit
+        required: true
+        type: string
+
+jobs:
+  push_translations:
+    uses: hitobito/hitobito/.github/workflows/push-translations.yml@task/4668-tx-push-translations
+    with:
+      since: ${{ inputs.since }}
+      core_ref: task/4668-tx-push-translations
+    secrets:
+      TRANSIFEX_TOKEN: ${{ secrets.TRANSIFEX_TOKEN }}

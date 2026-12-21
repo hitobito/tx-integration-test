@@ -1,10 +1,8 @@
 [main]
 host = https://www.transifex.com
+type = YML
 
-# Org-, Projekt- und Ressourcen-Slug nach T1 aus Transifex eintragen
-# (die Integration legt die Ressource selbst an).
-[o:ORG:p:PROJECT:r:RESOURCE]
+[o:hitobito:p:tx-integration-test:r:497b9f44fc2d7c519d48989b8d73f596]
 file_filter = config/locales/views.<lang>.yml
 source_file = config/locales/views.de.yml
 source_lang = de
-type = YML
