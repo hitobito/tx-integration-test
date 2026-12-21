@@ -6,7 +6,7 @@ fr:
     changed_later: "Nouveau texte, reformulé en T4"
     placeholder_later: "Invité à l'événement %{event_name}"
     added: Nouvelle clé de T4
-    restore_marker: Restauration après le test T6
+    restore_marker: Restauration après T6
     t13_new_key: Nouvelle clé avec traduction fr dans le même commit
     t15_new_key: Nouvelle clé de T15
     multiline: |-
